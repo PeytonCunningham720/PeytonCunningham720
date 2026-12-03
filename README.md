@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./headshot.jpg" alt="Peyton Cunningham" width="180">
-</p>
-
 <h1 align="center">Peyton Cunningham</h1>
 <h3 align="center">Implementation Specialist | SaaS, Healthcare & Outdoor Industry Technology</h3>
 
