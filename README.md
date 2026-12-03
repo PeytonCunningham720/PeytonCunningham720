@@ -45,8 +45,8 @@ I'm looking for **implementation roles in SaaS, healthcare technology, and the o
 
 ## 📂 Featured Projects
 
-### 🚐 [Custom Camper Van Conversions](https://github.com/PeytonCunningham720/promaster-van-build)
-I design and build luxury camper vans (Mercedes Sprinter 144"; Ram ProMaster 159"), working with each client from start to finish and beyond. Each build is documented here with plans, parts lists, and troubleshooting write-ups: Victron/LiFePO4 electrical, diesel heat, refrigeration, propane, and Starlink.
+### 🚐 [Custom Camper Van Conversions](https://github.com/PeytonCunningham720/van-builds)
+I design and build luxury camper vans ([Mercedes Sprinter 144"](https://github.com/PeytonCunningham720/van-builds/tree/main/mercedes-sprinter-144); [Ram ProMaster 159"](https://github.com/PeytonCunningham720/van-builds/tree/main/ram-promaster-159)), working with each client from start to finish and beyond. Each build is documented here with plans, parts lists, and troubleshooting write-ups: Victron/LiFePO4 electrical, diesel heat, refrigeration, propane, and Starlink.
 
 <!-- Add more featured projects here, for example:
 ### 📊 [Project Name](https://github.com/PeytonCunningham720/repo-name)
