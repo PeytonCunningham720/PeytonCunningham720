@@ -48,6 +48,9 @@ I'm looking for **implementation roles in SaaS, healthcare technology, and the o
 ### 🚐 [Custom Camper Van Conversions](https://github.com/PeytonCunningham720/van-builds)
 I design and build luxury camper vans ([Mercedes Sprinter 144"](https://github.com/PeytonCunningham720/van-builds/tree/main/mercedes-sprinter-144); [Ram ProMaster 159"](https://github.com/PeytonCunningham720/van-builds/tree/main/ram-promaster-159)), working with each client from start to finish and beyond. Each build is documented here with plans, parts lists, and troubleshooting write-ups: Victron/LiFePO4 electrical, diesel heat, refrigeration, propane, and Starlink.
 
+### 🐦 [Cawler ID: Bird Call Identifier](https://github.com/PeytonCunningham720/cawler-id)
+A web app that identifies birds from a recorded bird call, built with a four-person team at CU Boulder using Agile Scrum. A Python neural network trained on Xeno-canto audio spectrograms (librosa) classifies the call, served through a Flask web app with user accounts, identification history, and a PostgreSQL database of bird details.
+
 <!-- Add more featured projects here, for example:
 ### 📊 [Project Name](https://github.com/PeytonCunningham720/repo-name)
 One or two sentences on what it does and who it helps.
